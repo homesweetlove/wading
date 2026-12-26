@@ -42,15 +42,27 @@ The most dramatic theme, inspired by night-ceremony posters.
 - Date and venue presented like an event poster
 - Strong contrast on both desktop and mobile
 
-Use the theme button at the bottom-right to switch between the three designs.
-The selected theme is saved to `localStorage` and restored on later visits.
+### 4. Rose Atelier
+
+An arched invitation with a burgundy ribbon leads into a letter, the date and venue details.
+
+### 5. Coastal Postcard
+
+A sailboat, waves and a postmark frame the invitation. The front and back of the postcard sit side by side on wide screens and stack on phones.
+
+### 6. Modern Vow
+
+Bold type and a perforated ticket put the date and venue front and center. The ticket stub moves below the invitation on mobile.
+
+Use the theme button at the bottom-right to switch between six designs.
+The selected theme is saved to `localStorage` and restored on later visits. A valid theme in the URL takes precedence. Try `?theme=rose-atelier`, `?theme=coastal-postcard` or `?theme=modern-vow`. Unknown values fall back to the saved choice or the default.
 
 ---
 
 ## Main Features
 
 - Responsive layouts for desktop, tablet, and mobile
-- Three distinct wedding design experiences
+- Six distinct wedding design experiences
 - Real-time D-Day countdown
 - Ceremony date, time, and venue information
 - Naver Map search link
@@ -70,7 +82,7 @@ wading/
 │  ├─ index.css
 │  ├─ theme.ts
 │  └─ components/
-│     ├─ WeddingExperience.tsx   # Three wedding layouts
+│     ├─ WeddingExperience.tsx   # Six wedding layouts
 │     ├─ ThemePicker.tsx         # Theme preview / selection
 │     └─ ErrorBoundary.tsx
 ├─ index.html
