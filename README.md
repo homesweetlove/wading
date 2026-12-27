@@ -13,6 +13,8 @@ Live demo: [wading.vercel.app](https://wading.vercel.app)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-wading.vercel.app-000000?logo=vercel&logoColor=white)](https://wading.vercel.app)
 
+![wading demo](docs/demo.gif)
+
 The sample invitation is for `Jihoon & Minji`, `2026.10.24`, at `Grand Hyatt Seoul` (그랜드 하얏트 서울).
 
 ## Features
